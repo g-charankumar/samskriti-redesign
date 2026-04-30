@@ -1674,7 +1674,7 @@ footer {
   color: var(--muted);
   font-size: 17px;
   line-height: 1.6;
-  max-width: 440px;
+  max-width: max-content;
 }
 
 .studio-grid {
